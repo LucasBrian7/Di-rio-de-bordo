@@ -10,15 +10,17 @@ body {
     display: flex;
     justify-content: center;
     padding: 30px;
+    color: #222;
+    line-height: 1.5;
 }
 
 .container {
     width: 100%;
     max-width: 700px;
-    background: white;
+    background: #fff;
     padding: 25px;
     border-radius: 12px;
-    box-shadow: 0 5px 15px rgba(0,0,0,.15);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .15);
 }
 
 h1 {
@@ -33,6 +35,11 @@ form {
     gap: 15px;
 }
 
+label {
+    font-weight: bold;
+    color: #333;
+}
+
 input,
 textarea,
 button {
@@ -42,6 +49,13 @@ button {
     font-size: 16px;
 }
 
+input:focus,
+textarea:focus,
+button:focus {
+    outline: 3px solid #90caf9;
+    outline-offset: 2px;
+}
+
 textarea {
     resize: vertical;
     min-height: 120px;
@@ -49,10 +63,10 @@ textarea {
 
 button {
     background: #1976d2;
-    color: white;
+    color: #fff;
     border: none;
     cursor: pointer;
-    transition: .3s;
+    transition: background .3s ease;
 }
 
 button:hover {
@@ -102,18 +116,16 @@ li p {
     background: #a60028;
 }
 
-@media (max-width:600px) {
-
-    body{
-        padding:15px;
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
     }
 
-    .container{
-        padding:20px;
+    .container {
+        padding: 20px;
     }
 
-    h1{
-        font-size:28px;
+    h1 {
+        font-size: 28px;
     }
-
 }
